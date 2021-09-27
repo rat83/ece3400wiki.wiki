@@ -8,7 +8,8 @@ This project was meant to provide insight on basic use of the Arduino, and the s
 
 We assembled our robot from a provided chassis, caster wheel, and servomotors. We encountered little difficulty at this step, however as we assembled the robot further our wiring had grown to a rat's nest and will eventually require rewiring to ensure room exists for future components, which we do preemptively between Labs 1 and 2. We assembled the servomotor circuitry with the Arduino on a large breadboard, before testing the servomotors with a simple test program.
 
-
+![](https://raw.githubusercontent.com/rat83/ece3400wiki/main/image0(3).jpeg)
+Image of fully assembled robot during a sensor test.
 
 ### Servomotor Testing
 
