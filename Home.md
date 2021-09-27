@@ -6,7 +6,7 @@ This project was meant to provide insight on basic use of the Arduino, and the s
 
 ### Robot Assembly
 
-We assembled our robot from a provided chassis, caster wheel, and servomotors. We encountered little difficulty at this step, however as we assembled the robot further our wiring had grown to a rat's nest and will eventually require rewiring to ensure room exists for future components. We assembled the servomotor circuitry with the Arduino on a large breadboard, before testing the servomotors with a simple test program.
+We assembled our robot from a provided chassis, caster wheel, and servomotors. We encountered little difficulty at this step, however as we assembled the robot further our wiring had grown to a rat's nest and will eventually require rewiring to ensure room exists for future components, which we do preemptively between Labs 1 and 2. We assembled the servomotor circuitry with the Arduino on a large breadboard, before testing the servomotors with a simple test program.
 
 ### Servomotor Testing
 
@@ -16,4 +16,5 @@ The servo test for the wiki page is [linked here](https://youtu.be/O7qdkd2CErg).
 
 ### Ultrasound Sensor Testing
 
-Ultrasound sensors for the most part were plug-and-play due to the very helpful provided interrupt routine code. When wiring up the 
+Ultrasound sensors for the most part were plug-and-play due to the very helpful provided interrupt routine code. When wiring up the ultrasound we placed wires with respect to where the pins were in the provided code, however during the rewiring we perform before Lab 2, we may have to readjust the exact pin locations. 
+
