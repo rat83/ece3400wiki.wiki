@@ -18,4 +18,5 @@ The servo test for the wiki page is [linked here](https://youtu.be/O7qdkd2CErg).
 
 Ultrasound sensors for the most part were plug-and-play due to the very helpful provided interrupt routine code. When wiring up the ultrasound we placed wires with respect to where the pins were in the provided code, however during the rewiring we perform before Lab 2, we may have to readjust the exact pin locations. 
 
-![](https://raw.githubusercontent.com/rat83/ece3400wiki/main/maze-start.png)
+![Measurements from maze start](https://raw.githubusercontent.com/rat83/ece3400wiki/main/maze-start.png)
+
