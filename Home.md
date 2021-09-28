@@ -31,6 +31,6 @@ Measurements from maze turn 3
 
 Maze navigation is achieved by an FSM model with states for left turn, right turn, and U turn, should the sensors detect a wall on the right, left, or on both sides respectively, with an iterator to allow us to enter a done state after five turns are taken. The done state drives the robot forward out of the maze and executes the 540 degree final spin. Achieving proper FSM behavior was relatively time-consuming, however the most difficult and time-consuming part of the lab was surprisingly fine-tuning the delay time. The delays would turn 90 degrees one trial, and then turn 10 degrees more or less the next trial, causing many failed trials due to inconsistent servo behavior. Below are our two best trials.
 
-[https://youtu.be/CYFf1qrX5ac](Video of failed and nearly successful trial, with slight error in spin)
+[Video of failed and nearly successful trial, with slight error in spin](https://youtu.be/CYFf1qrX5ac)
 
-[https://youtu.be/abCT6270N7w](Video of successful maze trial, but mirrored.)
+[Video of successful maze trial, but mirrored.](https://youtu.be/abCT6270N7w)
