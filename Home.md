@@ -25,7 +25,7 @@ Ultrasound sensors for the most part were plug-and-play due to the very helpful 
 Measurements from maze start
 
 ![Measurements from maze end](https://raw.githubusercontent.com/rat83/ece3400wiki/main/maze-end.png)
-Measurements from maze end
+Measurements from maze turn 3
 
 ### Maze nagivation
 
