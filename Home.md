@@ -34,3 +34,17 @@ Maze navigation is achieved by an FSM model with states for left turn, right tur
 [Video of failed and nearly successful trial, with slight error in spin](https://youtu.be/CYFf1qrX5ac)
 
 [Video of successful maze trial, but mirrored.](https://youtu.be/abCT6270N7w)
+
+## Lab 2: Phototransistor and Seven Segment Display
+
+### Objectives
+
+This lab was meant for us to install systems to collect data about frequencies of IR light, and set up a seven-segment display to output these results to the user
+
+### Testing the phototransistor
+
+For the first part of the lab we prepared an LED test circuit and set it up to pulse at 1000Hz by using a 60 ohm resistor with a 1.2 V pulsing voltage generated from a function generator. We set up a phototransistor test bed with the prescribed 2 kohm pull down resistor, and connected the oscilloscope leads to first confirm output from the function generator, then to confirm that the phototransistor was reading the oscillation correctly. 
+
+## Lab 3
+
+## Lab 4
