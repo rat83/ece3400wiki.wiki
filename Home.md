@@ -45,6 +45,22 @@ This lab was meant for us to install systems to collect data about frequencies o
 
 For the first part of the lab we prepared an LED test circuit and set it up to pulse at 1000Hz by using a 60 ohm resistor with a 1.2 V pulsing voltage generated from a function generator. We set up a phototransistor test bed with the prescribed 2 kohm pull down resistor, and connected the oscilloscope leads to first confirm output from the function generator, then to confirm that the phototransistor was reading the oscillation correctly. 
 
+![Photo of LED test circuit](https://github.com/rat83/ece3400wiki/blob/main/image5.jpeg)
+
+![My partner and I testing the phototransistor](https://github.com/rat83/ece3400wiki/blob/main/image2.jpeg)
+
+![Image of oscilloscope reading. It reports 1.2V at RMS](https://github.com/rat83/ece3400wiki/blob/main/image0(4).jpeg)
+
+### Displaying phototransistor readings on the serial monitor
+
+The code provided for this task was mostly functional as provided, and the phototransistor circuits were not difficult to add to the robot, so this part of the lab was not terribly difficult. We first added the three phototransistors to the robot with 2k pull-down resistors. We then loaded the program onto the robot, and with minimal code modifications we were able to get a read to display in the serial monitor. Getting a reading from the phototransistor required us to bring the robot very close to the LED. Other groups were having a similar problem, so we chalked this problem up to low power output from the LED. This may be worth investigating if a higher power IR signal does not get read by the phototransistors.
+
+![Serial monitor reading](https://github.com/rat83/ece3400wiki/blob/main/serialmonitorphototransistor.png)
+
+### Assembling the seven-segment display
+
+For the second part of the lab, my partner did most of the preliminary assembly of the circuit. I ended up debugging the circuit after the fact The seven segment display circuit was rather complex, so this was actually the more time consuming aspect of the lab. 
+
 ## Lab 3
 
 ## Lab 4
