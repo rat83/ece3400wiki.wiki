@@ -27,7 +27,7 @@ Measurements from maze start
 ![Measurements from maze end](https://raw.githubusercontent.com/rat83/ece3400wiki/main/maze-end.png)
 Measurements from maze turn 3
 
-### Maze nagivation
+### Maze navigation
 
 Maze navigation is achieved by an FSM model with states for left turn, right turn, and U turn, should the sensors detect a wall on the right, left, or on both sides respectively, with an iterator to allow us to enter a done state after five turns are taken. The done state drives the robot forward out of the maze and executes the 540 degree final spin. Achieving proper FSM behavior was relatively time-consuming, however the most difficult and time-consuming part of the lab was surprisingly fine-tuning the delay time. The delays would turn 90 degrees one trial, and then turn 10 degrees more or less the next trial, causing many failed trials due to inconsistent servo behavior. Below are our two best trials.
 
@@ -44,6 +44,9 @@ This lab was meant for us to install systems to collect data about frequencies o
 ### Testing the phototransistor
 
 For the first part of the lab we prepared an LED test circuit and set it up to pulse at 1000Hz by using a 60 ohm resistor with a 1.2 V pulsing voltage generated from a function generator. We set up a phototransistor test bed with the prescribed 2 kohm pull down resistor, and connected the oscilloscope leads to first confirm output from the function generator, then to confirm that the phototransistor was reading the oscillation correctly. 
+
+![](https://pages.github.coecis.cornell.edu/dsb298/wiki/images/irrec.jpg)
+Circuit diagram for the phototransistor
 
 ![Photo of LED test circuit](https://github.com/rat83/ece3400wiki/blob/main/image5.jpeg)
 Photo of LED test circuit
@@ -64,6 +67,9 @@ Serial monitor reading
 ### Assembling the seven-segment display
 
 For the second part of the lab, my partner did most of the preliminary assembly of the circuit. I ended up debugging the circuit after the fact The seven segment display circuit was rather complex, so this was actually the more time consuming aspect of the lab. Our circuit suffered many issues, most of which were based upon not bridging power and ground to all portions of the breadboard. This circuit was initially assembled with the pins controlling the display wired to analog pins, but this had to be changed in consideration of future additions to the base board. During circuit debugging we decided to place all the resistors on an auxilliary board and use color-coded wires to connect pins A through H to the microcontroller through this auxilliary board. We were able to get the display to show 2468 after loading the provided code for the seven segment display. We then took the provided code and added a check to divide by 10 if the number is above 9999, then send a signal to activate the decimal point on the second digit so we could display numbers greater than 9999. As we cannot have numbers with more than 5 digits this is sufficient for our needs.
+
+![](https://pages.github.coecis.cornell.edu/dsb298/wiki/images/7segimg.jpg)
+Circuit diagram for the seven-segment display
 
 ![](https://github.com/rat83/ece3400wiki/blob/main/image3.jpeg)
 Picture of completed circuit, displaying 2468. The camera shutter speed did not agree with the display in this photo, unfortunately.
