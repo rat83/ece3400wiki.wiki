@@ -109,5 +109,9 @@ In constructing the amplifier circuit, we initially used a different kind of cap
 
 Image of amplifier circuit. Output from the microphone is wired in via the blue wire on the upper part of the circuit, and post-filter output is wired out from the blue wire on the lower part of the circuit. The purple wire does nothing except hold this breadboard down on the robot.
 
+### MATLAB and Arduino base code
+
+The basic code 
+
 ## Lab 4
 
