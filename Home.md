@@ -87,4 +87,6 @@ This lab was designed to give us experience with digital signal processing, spec
 
 ### LTSpice Component
 
+For the LTSpice component, I was unable to open LTSpice on the lab computers and did not have a laptop at the time. My partner later performed this step and most coding work for this lab, while I did the majority of the physical circuit design with some assistance with MATLAB functionality. 
+
 ## Lab 4
