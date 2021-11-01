@@ -87,9 +87,19 @@ This lab was designed to give us experience with digital signal processing, spec
 
 ### LTSpice Component
 
-For the LTSpice component, I was unable to open LTSpice on the lab computers and did not have a laptop at the time. My partner later performed this step and most coding work for this lab, while I did the majority of the physical circuit design with some assistance with MATLAB functionality. For the LTSpice intro, he created the low-pass and high-pass filters
+For the LTSpice component, I was unable to open LTSpice on the lab computers and did not have a laptop at the time. My partner later performed this step and most coding work for this lab, while I did the majority of the physical circuit design with some assistance with MATLAB functionality. For the LTSpice intro, he created the low-pass and high-pass filters.
 
+![](https://github.com/rat83/ece3400wiki/blob/main/high_pass.PNG)
+Image of high-pass filter test result in LTSpice.
 
+![](https://github.com/rat83/ece3400wiki/blob/main/low_pass.PNG)
+Image of low-pass filter test result in LTSpice.
+
+### Circuit construction.
+
+Our circuit was constructed in three parts: the basic microphone circuit on the robot, the improved amplifier circuit attached to an ancillary board, and the final filter put on the same board as the amplifier on the amp's output. All circuit construction was done preemptively due to not having access to a laptop at the first lab session, however the circuit was constructed to allow for later piecemeal testing of the microphone with/without the amp and filter with the Arduino/MATLAB code. Construction of the circuit was done by following the diagrams in the handout, with provided values for circuit components. Filter design used a selected capacitor/resistor to indicate a frequency response filtering out about 600 Hz
+
+![](https://github.com/rat83/ece3400wiki/blob/main/BF7CED05-AB84-44AB-B2F6-48EDFFEA8962.jpeg)
 
 ## Lab 4
 
