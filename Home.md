@@ -107,7 +107,7 @@ In constructing the amplifier circuit, we initially used a different kind of cap
 
 ![](https://github.com/rat83/ece3400wiki/blob/main/197FE43D-899D-49DC-8148-C553203EB430.jpeg)
 
-Image of amplifier circuit. Output from the microphone is wired in via the blue wire on the upper part of the circuit, and post-filter output is wired out from the blue wire on the lower part of the circuit
+Image of amplifier circuit. Output from the microphone is wired in via the blue wire on the upper part of the circuit, and post-filter output is wired out from the blue wire on the lower part of the circuit. The purple wire does nothing except hold this breadboard down on the robot.
 
 ## Lab 4
 
