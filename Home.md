@@ -101,5 +101,13 @@ Our circuit was constructed in three parts: the basic microphone circuit on the 
 
 ![](https://github.com/rat83/ece3400wiki/blob/main/BF7CED05-AB84-44AB-B2F6-48EDFFEA8962.jpeg)
 
+Image of basic microphone circuit on the robot. The mic circuit has a resistor and capacitor for basic high-pass filtering but it does not produce a strong response on its own.
+
+In constructing the amplifier circuit, we initially used a different kind of capacitor, but due to poor performance we swapped them for the untrimmed ones that are seen in this image.
+
+![](https://github.com/rat83/ece3400wiki/blob/main/197FE43D-899D-49DC-8148-C553203EB430.jpeg)
+
+Image of amplifier circuit. Output from the microphone is wired in via the blue wire on the upper part of the circuit, and post-filter output is wired out from the blue wire on the lower part of the circuit
+
 ## Lab 4
 
