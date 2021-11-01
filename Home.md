@@ -80,6 +80,11 @@ Seven segment display showing 24680, rendered as 24.68 as per the spec.
 ![](https://github.com/rat83/ece3400wiki/blob/main/image4.jpeg)
 We thus had two boards which we store in two separate ESD bags
 
-## Lab 3
+## Lab 3: Filtering and FFTs: Performing DSP on the Arduino
+### Objectives
+
+This lab was designed to give us experience with digital signal processing, specifically with filtering and the FFT libraries. 
+
+### LTSpice Component
 
 ## Lab 4
