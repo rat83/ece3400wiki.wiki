@@ -107,11 +107,13 @@ In constructing the amplifier circuit, we initially used a different kind of cap
 
 ![](https://github.com/rat83/ece3400wiki/blob/main/197FE43D-899D-49DC-8148-C553203EB430.jpeg)
 
-Image of amplifier circuit. Output from the microphone is wired in via the blue wire on the upper part of the circuit, and post-filter output is wired out from the blue wire on the lower part of the circuit. The purple wire does nothing except hold this breadboard down on the robot.
+Image of amplifier circuit. Output from the microphone is wired in via the blue wire on the upper part of the circuit, and post-filter output is wired out from the blue wire on the lower part of the circuit. Our filter uses a .1 microfarad capacitor and a 2.7 kiloohm resistor which should be a high-pass filter that passes around 580 Hz. The purple wire does nothing except hold this breadboard down on the robot.
 
 ### MATLAB and Arduino base code
 
-The basic code 
+The basic code for the Arduino simply read the output from the microphone and subsequently outputted it to the serial monitor. We then used MATLAB to read this data, and produce some plots of the Fourier transform of the output from the Arduino in Matlab.
+
+
 
 ## Lab 4
 
