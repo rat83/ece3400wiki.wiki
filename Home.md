@@ -117,7 +117,7 @@ The basic code for the Arduino simply read the output from the microphone and su
 
 Graph of unamplified microphone output
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/amp_fft_500.jpg)
+![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/amp_fft_500.jpg?token=ARJYKELYZLS4ZDQOYSZWJ33BQCH2G)
 
 Graph of amplified microphone output
 
