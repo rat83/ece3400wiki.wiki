@@ -131,7 +131,7 @@ After the filter was added to the circuit, we then modified the code to smooth t
 
 Graph of experimental H against simulated H
 
-![Graph of difference between experimental and simulated H](https://raw.githubusercontent.com/rat83/ece3400wiki/main/image-1.png)
+![](https://raw.githubusercontent.com/rat83/ece3400wiki/main/image-1.png)
 
 Graph of difference between experimental and simulated H
 
@@ -141,7 +141,7 @@ Finally, our last task was to implement an FFT library on the Arduino to facilit
 
 Graph for Arduino reading a signal of 500 Hz.
 
-![Graph for Arduino reading a signal of 700 Hz](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_700.jpg?token=ARJYKEOVXCRTTEHM4RWMX4LBQCITM)
+![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_700.jpg?token=ARJYKEOVXCRTTEHM4RWMX4LBQCITM)
 
 Graph for Arduino reading a signal of 700 Hz.
 
