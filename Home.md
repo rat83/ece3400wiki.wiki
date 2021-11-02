@@ -127,21 +127,21 @@ Graph of amplified microphone output with the active filter added.
 
 After the filter was added to the circuit, we then modified the code to smooth the reading from the serial monitor and took readings from before and after the filter. We divided these two readings to produce a graph of an experimental transfer function. We then plotted this against the simulated high-pass filter from LTSpice, then plotted the difference between the two.
 
-![](https://raw.githubusercontent.com/rat83/ece3400wiki/main/image.png)
+![](https://github.com/rat83/ece3400wiki/blob/main/image.png)
 
 Graph of experimental H against simulated H
 
-![](https://raw.githubusercontent.com/rat83/ece3400wiki/main/image-1.png)
+![](https://github.com/rat83/ece3400wiki/blob/main/image-1.png)
 
 Graph of difference between experimental and simulated H
 
 Finally, our last task was to implement an FFT library on the Arduino to facilitate on-board frequency measurement to start the robot's tasks in Lab 4 and the demo. We modified the code to contain an ISR for ADC sampling of the microphone measurements, then performs a FFT on these readings once it takes its samples. We outputted this data to Matlab to read it but not process it, and after some fiddling with the code we were able to get reasonable outputs. Although the data 'peaked' at very low values, this frequency response is invalid. We measure significant peaks for 500, 700, and 900 Hz when looking for those to be above ~35 on the Arduino's FFT y axis in positions ~50, ~70, and ~90 on the X axis respectively.
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_500.jpg?token=ARJYKEN42O54O6ZH4TZBKD3BQCIQG)
+![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/arduino_fft_500.jpg)
 
 Graph for Arduino reading a signal of 500 Hz.
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_700.jpg?token=ARJYKEOVXCRTTEHM4RWMX4LBQCITM)
+![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/arduino_fft_700.jpg)
 
 Graph for Arduino reading a signal of 700 Hz.
 
