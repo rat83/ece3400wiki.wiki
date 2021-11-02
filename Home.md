@@ -121,7 +121,15 @@ Graph of unamplified microphone output
 
 Graph of amplified microphone output
 
-After the filter was added to the circuit, we then modified the code to smooth the reading from the serial monitor and took readings from before and after the filter. We plotted this against the simulated high-pass filter from LTSpice, then plotted the difference between the two.
+After the filter was added to the circuit, we then modified the code to smooth the reading from the serial monitor and took readings from before and after the filter. We divided these two readings to produce a graph of an experimental transfer function. We then plotted this against the simulated high-pass filter from LTSpice, then plotted the difference between the two.
+
+![](https://raw.githubusercontent.com/rat83/ece3400wiki/main/image.png)
+
+Graph of experimental H against simulated H
+
+![Graph of difference between experimental and simulated H](https://raw.githubusercontent.com/rat83/ece3400wiki/main/image-1.png)
+
+Graph of difference between experimental and simulated H
 
 
 
