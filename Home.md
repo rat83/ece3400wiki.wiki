@@ -121,5 +121,9 @@ Graph of unamplified microphone output
 
 Graph of amplified microphone output
 
+After the filter was added to the circuit, we then modified the code to smooth the reading from the serial monitor and took readings from before and after the filter. We plotted this against the simulated high-pass filter from LTSpice, then plotted the difference between the two.
+
+
+
 ## Lab 4
 
