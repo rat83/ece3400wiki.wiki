@@ -113,13 +113,17 @@ Image of amplifier circuit. Output from the microphone is wired in via the blue 
 
 The basic code for the Arduino simply read the output from the microphone and subsequently outputted it to the serial monitor. We then used MATLAB to read this data, and produce some plots of the Fourier transform of the output from the Arduino in Matlab.
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/active_fft_500.jpg?token=ARJYKEIBFDLQGFSBGGUW3W3BQCHXK)
+![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/mic_fft_500.jpg?token=ARJYKEO5UQJFQUYE4AXISS3BQCH7E)
 
 Graph of unamplified microphone output
 
 ![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/amp_fft_500.jpg?token=ARJYKELYZLS4ZDQOYSZWJ33BQCH2G)
 
 Graph of amplified microphone output
+
+![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/active_fft_500.jpg?token=ARJYKEJGDQRZW27ASH7UAOLBQCIEQ)
+
+Graph of amplified microphone output with the active filter added.
 
 After the filter was added to the circuit, we then modified the code to smooth the reading from the serial monitor and took readings from before and after the filter. We divided these two readings to produce a graph of an experimental transfer function. We then plotted this against the simulated high-pass filter from LTSpice, then plotted the difference between the two.
 
@@ -131,7 +135,22 @@ Graph of experimental H against simulated H
 
 Graph of difference between experimental and simulated H
 
+Finally, our last task was to implement an FFT library on the Arduino to facilitate on-board frequency measurement to start the robot's tasks in Lab 4 and the demo. We modified the code to contain an ISR for ADC sampling of the microphone measurements, then performs a FFT on these readings once it takes its samples. We outputted this data to Matlab to read it but not process it, and after some fiddling with the code we were able to get reasonable outputs. Although the data 'peaked' at very low values, this frequency response is invalid. We measure significant peaks for 500, 700, and 900 Hz when looking for those to be above ~35 on the Arduino's FFT y axis in positions ~50, ~70, and ~90 on the X axis respectively.
 
+![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_500.jpg?token=ARJYKEN42O54O6ZH4TZBKD3BQCIQG)
+
+Graph for Arduino reading a signal of 500 Hz.
+
+![Graph for Arduino reading a signal of 700 Hz](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_700.jpg?token=ARJYKEOVXCRTTEHM4RWMX4LBQCITM)
+
+Graph for Arduino reading a signal of 700 Hz.
+
+![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_900.jpg?token=ARJYKEJDUQ3UTQQKOXRMSN3BQCIPW)
+
+Graph for Arduino reading a signal of 900 Hz.
+
+The 900Hz reading is useful because it informs what range we should investigate to implement the FFT triggered robot start. We expect a value ~ 90-100 on the X axis to show a peak of 35 when the played melody should cause our robot to start moving.
 
 ## Lab 4
 
+Coming soon
