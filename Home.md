@@ -145,7 +145,7 @@ Graph for Arduino reading a signal of 500 Hz.
 
 Graph for Arduino reading a signal of 700 Hz.
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/arduino_fft_900.jpg?token=ARJYKEJDUQ3UTQQKOXRMSN3BQCIPW)
+![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/arduino_fft_900.jpg)
 
 Graph for Arduino reading a signal of 900 Hz.
 
