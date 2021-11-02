@@ -113,15 +113,15 @@ Image of amplifier circuit. Output from the microphone is wired in via the blue 
 
 The basic code for the Arduino simply read the output from the microphone and subsequently outputted it to the serial monitor. We then used MATLAB to read this data, and produce some plots of the Fourier transform of the output from the Arduino in Matlab.
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/mic_fft_500.jpg?token=ARJYKEO5UQJFQUYE4AXISS3BQCH7E)
+![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/mic_fft_500.jpg)
 
 Graph of unamplified microphone output
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/amp_fft_500.jpg?token=ARJYKELYZLS4ZDQOYSZWJ33BQCH2G)
+![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/amp_fft_500.jpg)
 
 Graph of amplified microphone output
 
-![](https://raw.githubusercontent.com/rat83/ECE3400_Labs/main/Lab%203/active_fft_500.jpg?token=ARJYKEJGDQRZW27ASH7UAOLBQCIEQ)
+![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/active_fft_500.jpg)
 
 Graph of amplified microphone output with the active filter added.
 
