@@ -161,4 +161,6 @@ For Lab 4, we were tasked with creating hardware and implementing code to enable
 
 We were first required to solder together our antenna relay with a board in order to allow the antenna to interface with the Arduino's SPI bus properly. To do this, we did some rudimentary soldering to attach pins to a small PCB, as well as a small socket into which we could attach the antenna. We were provided a soldering guide by Prof. Poitras which we were required to watch prior to performing this lab. We arrived at the lab early to secure a soldering station, we retrieved the required pins and socket, and began soldering.
 
+![](https://github.com/rat83/ece3400wiki/blob/main/rf%20thingy.png?raw=true)
 
+We made two soldered PCBs in the model shown above, attached an antenna board (the black board) to them, and plugged one into our base station and another into our robot. The three upwards-facing pins were wired to ports on the other side of the Arduino Nano Every. 
