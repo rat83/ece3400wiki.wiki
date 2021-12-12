@@ -165,8 +165,18 @@ We were first required to solder together our antenna relay with a board in orde
 
 We made two soldered PCBs in the model shown above, attached an antenna board (the black board) to them, and plugged one into our base station and another into our robot. The three upwards-facing pins were wired to ports on the other side of the Arduino Nano Every.
 
+### DSP for Start Tone
+
 ![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/arduino_fft_900.jpg)
 
 Next, we were required to write code that would accept readings from the microphone, and respond if a signal of 950Hz was detected. Our Lab 3 FFT code was able to relatively accurately discern frequencies, as seen in the above graph of 900 Hz. Our region of interest would be slightly higher though at around the 103 bucket. What we did afterwards was essentially the output from the microphone and move out of our busy-wait if the FFT reads a 'peak' at or around the 103 bucket, we were good to continue. This system, though slightly finicky due to power issues, did eventually work properly.
+
+### Phototransistor for Treasure Detection
+
+For our treasure detection, we performed two modifications, one to allow the result read from the phototransistor to be sent along the RF transciever to our base station, and a pre-filtering on our readings from the phototransistors to ensure we retrieve an accurate reading. To do this, we retrieved the past 100 valid samples from the phototransistor and accepted the lowest one that was prevalent, and if no more than 5 readings were grossly erroneous we accepted that as our value and sent it to the base station. We also implemented an accumulator which would be able to stop the robot upon detecting the second treasure. However, due to limitations in hardware we were not able to achieve consistent readings from the phototransistors. Our software worked during the demo, but only when we held the robot close to the treasure after navigating the maze.
+
+### Navigation code for the maze
+
+This was by far the most time consuming portion of this lab, due to the limitations of our sensors and poor voltage control to the motors. Although we had the option for a fourth sensor available to us, we found it too difficult to integrate and unneeded to program our navigation protocol. To do our navigation, we utilized a PID controller, but we also accepted absolute inputs from our sensors which we used to modify the error input to our PID to induce turns. This started as a relatively simple eight-state finite state machine, but we constantly elaborated upon the machine and adjusted thresholds to try and ensure correct behavior, or the ability to correct after incorrect behavior. 
 
 Unfortunately, in our excitement, we forgot to take a video of our robot performing the navigation. Prof. Poitras described the video as 'more for us' and not strictly necessary, and because we essentially instantly dismantled the robot we were unable to rerun the demo for video purposes. The demo was witness by myself, my lab partner, Prof. Poitras, and Ronin.
