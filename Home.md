@@ -163,6 +163,10 @@ We were first required to solder together our antenna relay with a board in orde
 
 ![](https://github.com/rat83/ece3400wiki/blob/main/rf%20thingy.png?raw=true)
 
-We made two soldered PCBs in the model shown above, attached an antenna board (the black board) to them, and plugged one into our base station and another into our robot. The three upwards-facing pins were wired to ports on the other side of the Arduino Nano Every. 
+We made two soldered PCBs in the model shown above, attached an antenna board (the black board) to them, and plugged one into our base station and another into our robot. The three upwards-facing pins were wired to ports on the other side of the Arduino Nano Every.
+
+![](https://github.com/rat83/ECE3400_Labs/blob/main/Lab%203/arduino_fft_900.jpg)
+
+Next, we were required to write code that would accept readings from the microphone, and respond if a signal of 950Hz was detected. Our Lab 3 FFT code was able to relatively accurately discern frequencies, as seen in the above graph of 900 Hz. Our region of interest would be slightly higher though at around the 103 bucket. What we did afterwards was essentially the output from the microphone and move out of our busy-wait if the FFT reads a 'peak' at or around the 103 bucket, we were good to continue. This system, though slightly finicky due to power issues, did eventually work properly.
 
 Unfortunately, in our excitement, we forgot to take a video of our robot performing the navigation. Prof. Poitras described the video as 'more for us' and not strictly necessary, and because we essentially instantly dismantled the robot we were unable to rerun the demo for video purposes. The demo was witness by myself, my lab partner, Prof. Poitras, and Ronin.
