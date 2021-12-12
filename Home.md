@@ -151,6 +151,12 @@ Graph for Arduino reading a signal of 900 Hz.
 
 The 900Hz reading is useful because it informs what range we should investigate to implement the FFT triggered robot start. We expect a value ~ 90-100 on the X axis to show a peak of 35 when the played melody should cause our robot to start moving.
 
-## Lab 4
+## Lab 4: RF Transceiver & Final Demo
 
-Coming soon
+### Objectives
+
+For Lab 4, we were tasked with creating hardware and implementing code to enable RF transmission and reception between our robot and our base station. After the RF transceiver is prepared, we were then tasked with making the robot ready and able to navigate an unknown maze, mostly requiring us to upgrade our robot's navigation and go back to ensure our other subsystems were functional within the spec mandated for the demo. Finally, as part of readying the robot for the demo, we were required to integrate all of these programs together to ensure proper functionality running together, and perform the demo successfully.
+
+### RF Transmission
+
+We were first required to solder together our antenna relay with a board in order to allow the antenna to interface with the Arduino's SPI bus properly. 
