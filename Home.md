@@ -164,3 +164,5 @@ We were first required to solder together our antenna relay with a board in orde
 ![](https://github.com/rat83/ece3400wiki/blob/main/rf%20thingy.png?raw=true)
 
 We made two soldered PCBs in the model shown above, attached an antenna board (the black board) to them, and plugged one into our base station and another into our robot. The three upwards-facing pins were wired to ports on the other side of the Arduino Nano Every. 
+
+Unfortunately, in our excitement, we forgot to take a video of our robot performing the navigation. Prof. Poitras described the video as 'more for us' and not strictly necessary, and because we essentially instantly dismantled the robot we were unable to rerun the demo for video purposes. The demo was witness by myself, my lab partner, Prof. Poitras, and Ronin.
