@@ -179,7 +179,7 @@ For our treasure detection, we performed two modifications, one to allow the res
 
 This was by far the most time consuming portion of this lab, due to the limitations of our sensors and poor voltage control to the motors. Although we had the option for a fourth sensor available to us, we found it too difficult to integrate and unneeded to program our navigation protocol. To do our navigation, we utilized a PID controller, but we also accepted absolute inputs from our sensors which we used to modify the error input to our PID to induce turns. This started as a relatively simple eight-state finite state machine, but we constantly elaborated upon the machine and adjusted thresholds to try and ensure correct behavior, or the ability to correct after incorrect behavior. Below is a video of us testing a version of our robot's PID controlled movement.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/nc8dFRB9T3s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[Video of robot PID controlled movement](https://youtu.be/nc8dFRB9T3s)
 
 ### Final Demo & Final Thoughts / Robot Photos 
 
