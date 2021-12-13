@@ -183,6 +183,8 @@ This was by far the most time consuming portion of this lab, due to the limitati
 
 Unfortunately, in our excitement, we forgot to take a video of our robot performing the navigation. Prof. Poitras described the video as 'more for us' and not strictly necessary, and because we essentially instantly dismantled the robot we were unable to rerun the demo for video purposes. The demo was witnessed by myself, my lab partner, Prof. Poitras, and Ronin.
 
+The demo did not go as well as it could have, due to our robot electing to ram a wall on the third turn. However, our algorithm was able to extricate itself and continue through the maze before finding the second treasure. As stated, the robot did not immediately detect the treasures within the maze, but was able to transmit the findings after when we held the robot closer. We were not penalized for this, because the root cause was a hardware limitation.
+
 ![](https://github.com/rat83/ece3400wiki/blob/main/image0.jpeg)
 Photo of our base station
 
