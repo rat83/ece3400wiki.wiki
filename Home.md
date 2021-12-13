@@ -177,6 +177,20 @@ For our treasure detection, we performed two modifications, one to allow the res
 
 ### Navigation code for the maze
 
-This was by far the most time consuming portion of this lab, due to the limitations of our sensors and poor voltage control to the motors. Although we had the option for a fourth sensor available to us, we found it too difficult to integrate and unneeded to program our navigation protocol. To do our navigation, we utilized a PID controller, but we also accepted absolute inputs from our sensors which we used to modify the error input to our PID to induce turns. This started as a relatively simple eight-state finite state machine, but we constantly elaborated upon the machine and adjusted thresholds to try and ensure correct behavior, or the ability to correct after incorrect behavior. 
+This was by far the most time consuming portion of this lab, due to the limitations of our sensors and poor voltage control to the motors. Although we had the option for a fourth sensor available to us, we found it too difficult to integrate and unneeded to program our navigation protocol. To do our navigation, we utilized a PID controller, but we also accepted absolute inputs from our sensors which we used to modify the error input to our PID to induce turns. This started as a relatively simple eight-state finite state machine, but we constantly elaborated upon the machine and adjusted thresholds to try and ensure correct behavior, or the ability to correct after incorrect behavior.
 
-Unfortunately, in our excitement, we forgot to take a video of our robot performing the navigation. Prof. Poitras described the video as 'more for us' and not strictly necessary, and because we essentially instantly dismantled the robot we were unable to rerun the demo for video purposes. The demo was witness by myself, my lab partner, Prof. Poitras, and Ronin.
+### Final Demo & Final Thoughts / Robot Photos 
+
+Unfortunately, in our excitement, we forgot to take a video of our robot performing the navigation. Prof. Poitras described the video as 'more for us' and not strictly necessary, and because we essentially instantly dismantled the robot we were unable to rerun the demo for video purposes. The demo was witnessed by myself, my lab partner, Prof. Poitras, and Ronin.
+
+![](https://github.com/rat83/ece3400wiki/blob/main/image0.jpeg)
+Photo of our base station
+
+![](https://github.com/rat83/ece3400wiki/blob/main/image5.jpeg)
+Photo of our robot right before the demo
+
+![](https://github.com/rat83/ece3400wiki/blob/main/image6.jpeg)
+Another photo of our base station
+
+![](https://github.com/rat83/ece3400wiki/blob/main/image4(1).jpeg)
+Another photo of our robot
